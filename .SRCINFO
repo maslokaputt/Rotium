@@ -1,16 +1,18 @@
 pkgbase = rotium
-	pkgdesc = Lightweight pixel-styled terminal music client
+	pkgdesc = Lightweight pixel-styled terminal music client powered by YouTube Music, yt-dlp, and mpv
 	pkgver = 0.1.0
 	pkgrel = 1
-	url = https://github.com/maslokaputt/rotium
+	url = https://github.com/maslokaputt/Rotium
 	arch = x86_64
+	arch = aarch64
 	license = MIT
 	makedepends = cargo
 	depends = mpv
 	depends = yt-dlp
 	depends = ffmpeg
 	depends = gcc-libs
-	source = rotium-0.1.0.tar.gz::https://github.com/maslokaputt/rotium/archive/v0.1.0.tar.gz
-	sha256sums = SKIP
+	options = !lto
+	source = rotium-0.1.0.tar.gz::https://github.com/maslokaputt/Rotium/archive/refs/tags/v0.1.0.tar.gz
+	sha256sums = bb3243dd09d311ed2993e51b0fc77ed343799a28294957db1c43ed1aec0ad7bf
 
 pkgname = rotium
