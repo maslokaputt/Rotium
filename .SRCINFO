@@ -1,0 +1,16 @@
+pkgbase = rotium
+	pkgdesc = Lightweight pixel-styled terminal music client
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/maslokaputt/rotium
+	arch = x86_64
+	license = MIT
+	makedepends = cargo
+	depends = mpv
+	depends = yt-dlp
+	depends = ffmpeg
+	depends = gcc-libs
+	source = rotium-0.1.0.tar.gz::https://github.com/maslokaputt/rotium/archive/v0.1.0.tar.gz
+	sha256sums = SKIP
+
+pkgname = rotium
