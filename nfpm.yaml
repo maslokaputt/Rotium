@@ -1,0 +1,25 @@
+name: "rotium"
+arch: "amd64"
+platform: "linux"
+version: "${VERSION}"
+section: "sound"
+priority: "optional"
+maintainer: "maslokaputt <maslokaput@proton.me>"
+description: "Lightweight pixel-styled terminal music client powered by YouTube Music, yt-dlp, and mpv"
+homepage: "https://github.com/maslokaputt/Rotium"
+license: "MIT"
+
+depends:
+  - mpv
+  - yt-dlp
+  - ffmpeg
+
+contents:
+  - src: ./target/release/rotium
+    dst: /usr/bin/rotium
+    file_info:
+      mode: 0755
+  - src: ./LICENSE
+    dst: /usr/share/licenses/rotium/LICENSE
+  - src: ./README.md
+    dst: /usr/share/doc/rotium/README.md
